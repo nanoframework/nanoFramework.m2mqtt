@@ -16,9 +16,9 @@
       },
       "nanoFramework.System.Device.Wifi": {
         "type": "Direct",
-        "requested": "[2.0.0-preview.55, 2.0.0-preview.55]",
-        "resolved": "2.0.0-preview.55",
-        "contentHash": "3uJyvWMKSUmOykJs9Z1aoBmAdAY60UreYG2+wmyevk87q6gtYW8aa+uVZs5E8VvzDOmFWvhEdJplEF6Ki+awkw=="
+        "requested": "[2.0.0-preview.56, 2.0.0-preview.56]",
+        "resolved": "2.0.0-preview.56",
+        "contentHash": "D7u5pT1CKTD3stqcohacLrw2JqAfUvxu/C7+sWTfWL1Ny3a0O1Q13hfASGtsKCz3kfpTZ86DTzTqk9NkHFwAYA=="
       },
       "nanoFramework.System.IO.Streams": {
         "type": "Direct",
