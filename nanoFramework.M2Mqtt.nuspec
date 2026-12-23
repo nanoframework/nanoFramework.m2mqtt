@@ -19,10 +19,10 @@
     <tags>m2m mqtt queue messaging internetofthings iot cloud netmf embedded micro netduino micro-framework hardware gadgeteer</tags>
     <dependencies>
       <group targetFramework=".NETnanoFramework1.0">
-        <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.137" />
+        <dependency id="nanoFramework.CoreLibrary" version="2.0.0-preview.149" />
         <dependency id="nanoFramework.Runtime.Events" version="2.0.0-preview.25" />
         <dependency id="nanoFramework.Runtime.Native" version="2.0.0-preview.36" />
-        <dependency id="nanoFramework.System.Collections" version="2.0.0-preview.36" />
+        <dependency id="nanoFramework.System.Collections" version="2.0.0-preview.39" />
         <dependency id="nanoFramework.System.Net" version="2.0.0-preview.67" />
       </group>
     </dependencies>
